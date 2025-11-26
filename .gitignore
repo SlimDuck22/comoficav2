@@ -1,0 +1,25 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/node_modules/
+frontend/.next/
+
+# Python / venv
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data / generated assets
+backend/data/rooms/
+backend/data/scenes/
+
+# Env / secrets
+.env
+.env.*
+
