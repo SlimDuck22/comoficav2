@@ -83,20 +83,6 @@ Isso sobe `uvicorn` (backend) e `next dev` (frontend) em paralelo.
 - Respostas com `imageURL` são baixadas automaticamente pelo backend.
 - Falta de `RUNWARE_API_KEY/MODEL_ID` ativa fallback (copia composite para `*_refined.png`).
 
-## Como publicar no GitHub
-1) Crie o repositório no GitHub (vazio).
-2) Na raiz do projeto, inicialize git (se ainda não): `git init`
-3) Adicione e faça commit:
-```bash
-git add .
-git commit -m "Add comofica MVP (FastAPI + Next.js)"
-```
-4) Aponte para o remoto e envie:
-```bash
-git remote add origin <URL-do-repo>
-git push -u origin main
-```
-
 ## Manutenção
 - PNGs de móveis: colocar em `backend/data/furniture/` com nomes definidos em `backend/app/models.py`.
 - Dados gerados: uploads e refinados ficam em `backend/data/rooms` e `backend/data/scenes`.
